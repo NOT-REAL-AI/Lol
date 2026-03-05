@@ -3,350 +3,445 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ЗАКОН В КАРМАНЕ • Правовая грамотность</title>
+    <title>ПРАВО В КАРМАНЕ • База знаний и ситуации</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
         }
         body {
-            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
-            background-color: #f5f7fc;
-            color: #1e1e2f;
-            line-height: 1.6;
-            padding: 20px 16px;
+            background-color: #f4f7fd;
+            padding: 25px 16px;
+            display: flex;
+            justify-content: center;
         }
-        .wrapper {
-            max-width: 1200px;
-            margin: 0 auto;
+        .site {
+            max-width: 1300px;
+            width: 100%;
             background: white;
-            border-radius: 40px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
-            padding: 30px 24px;
+            border-radius: 48px;
+            box-shadow: 0 30px 50px rgba(0,10,30,0.1);
+            padding: 30px 28px;
         }
         h1 {
-            font-size: 2.4rem;
-            font-weight: 700;
-            color: #0b1e3a;
-            border-left: 8px solid #2b5f8a;
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #0b1f3a;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+            border-left: 12px solid #2f5e8a;
             padding-left: 24px;
-            margin-bottom: 20px;
         }
         .badge {
-            background: #eef2f7;
-            color: #2b5f8a;
-            padding: 8px 18px;
-            border-radius: 40px;
+            background: #e2eaf5;
+            color: #1a3c5e;
+            padding: 10px 22px;
+            border-radius: 60px;
             font-weight: 600;
-            font-size: 1rem;
             display: inline-block;
-            margin-bottom: 24px;
+            margin-bottom: 28px;
         }
-        .disclaimer {
-            background: #f0f4fa;
-            padding: 20px 24px;
-            border-radius: 28px;
-            font-size: 0.95rem;
-            color: #2d3a4e;
-            margin-bottom: 36px;
-            border-left: 5px solid #2b5f8a;
+        .warning {
+            background: #fef3e4;
+            border-left: 8px solid #d97706;
+            padding: 22px 26px;
+            border-radius: 32px;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            color: #1e293b;
         }
         .grid {
             display: flex;
             flex-direction: column;
-            gap: 40px;
+            gap: 48px;
         }
-        .section {
-            background: #ffffff;
-            border-radius: 32px;
-            padding: 24px 24px;
-            box-shadow: 0 6px 16px rgba(0,20,40,0.04);
-            border: 1px solid #e7ecf3;
+        .block {
+            background: #f9fcff;
+            border-radius: 40px;
+            padding: 28px 26px;
+            border: 1px solid #d3e0f0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
         }
-        .section h2 {
-            font-size: 1.9rem;
-            font-weight: 650;
-            color: #0b1e3a;
-            margin-bottom: 24px;
+        .block h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0a1d35;
+            margin-bottom: 28px;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 14px;
         }
-        .section h2 span {
-            background: #2b5f8a;
+        .block h2 span {
+            background: #1d4663;
             color: white;
-            padding: 6px 18px;
+            padding: 8px 22px;
             border-radius: 60px;
-            font-size: 1.2rem;
+            font-size: 1.3rem;
         }
-        .cards {
+        .cols {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
         }
         .card {
-            background: #f8faff;
-            border-radius: 24px;
-            padding: 20px;
-            border: 1px solid #dbe1ec;
-            transition: all 0.1s;
-        }
-        .card:hover {
-            background: #eef3fe;
-            border-color: #2b5f8a;
+            background: white;
+            border-radius: 30px;
+            padding: 22px;
+            border: 1px solid #c9d9ec;
+            box-shadow: 0 4px 12px rgba(0,20,40,0.02);
         }
         .card h3 {
-            font-size: 1.4rem;
+            font-size: 1.6rem;
             font-weight: 650;
-            margin-bottom: 16px;
-            color: #0b1e3a;
-            border-bottom: 2px solid #b0c6dd;
+            margin-bottom: 18px;
+            color: #0f2b42;
+            border-bottom: 3px solid #b5cbe2;
             padding-bottom: 8px;
         }
-        .card ul {
+        .card h4 {
+            font-weight: 700;
+            color: #1d3d5c;
+            margin: 18px 0 10px;
+        }
+        .law-list {
             list-style: none;
-            margin-top: 12px;
         }
-        .card li {
-            margin-bottom: 12px;
+        .law-list li {
+            margin-bottom: 14px;
+            padding-left: 8px;
+            border-left: 4px solid #2f5e8a;
+            padding-left: 18px;
+            font-size: 1.05rem;
         }
-        .card a {
-            text-decoration: none;
-            color: #1e3b5c;
-            font-weight: 500;
-            background: white;
-            display: block;
-            padding: 10px 16px;
-            border-radius: 30px;
-            border: 1px solid #cdd9eb;
-            transition: all 0.1s;
-        }
-        .card a:hover {
-            background: #2b5f8a;
-            color: white;
-            border-color: #2b5f8a;
-        }
-        .inline-code {
-            background: #e3eaf3;
-            padding: 3px 10px;
-            border-radius: 40px;
-            font-family: monospace;
+        .tag {
+            background: #dee9f5;
+            color: #102b41;
+            padding: 4px 14px;
+            border-radius: 60px;
             font-size: 0.9rem;
-            color: #1b3b5c;
-        }
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px 30px;
-            margin: 40px 0 20px;
-            justify-content: center;
-        }
-        .footer-links a {
-            color: #2b5f8a;
             font-weight: 600;
-            text-decoration: none;
-            border-bottom: 2px solid transparent;
-        }
-        .footer-links a:hover {
-            border-bottom-color: #2b5f8a;
-        }
-        .small-note {
-            text-align: center;
-            color: #5f6f84;
-            font-size: 0.9rem;
-            margin-top: 40px;
-        }
-        hr {
-            border: none;
-            border-top: 2px dashed #cbd5e3;
-            margin: 30px 0;
-        }
-        .situation-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 22px;
-            margin-top: 20px;
+            display: inline-block;
+            margin-right: 8px;
+            margin-bottom: 8px;
         }
         .situation-item {
-            background: #f2f6fd;
+            background: #ffffff;
             border-radius: 28px;
             padding: 20px;
-            border-left: 6px solid #2b5f8a;
+            margin-bottom: 16px;
+            border-left: 8px solid #2f5e8a;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
         }
         .situation-item strong {
             font-size: 1.25rem;
+            color: #13324f;
             display: block;
-            margin-bottom: 10px;
-            color: #0a1e3a;
+            margin-bottom: 12px;
         }
-        .button-like {
-            background: white;
-            border: 1px solid #b8c7df;
-            padding: 6px 14px;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            display: inline-block;
-            margin-top: 12px;
-            cursor: default;
+        .phrase {
+            background: #eaf1fb;
+            border-radius: 40px;
+            padding: 14px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            border: 1px solid #b8cde8;
+        }
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #adc4e0, transparent);
+            margin: 32px 0;
+        }
+        .footer-note {
+            text-align: center;
+            color: #4a5c74;
+            margin-top: 45px;
+            font-size: 1rem;
         }
     </style>
 </head>
 <body>
-<div class="wrapper">
-    
-    <!-- Шапка -->
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 10px;">
-        <h1>⚖️ ЗАКОН В КАРМАНЕ</h1>
-        <div class="badge">16+ • правовая грамотность</div>
+<div class="site">
+    <h1>⚖️ ПРАВО В КАРМАНЕ</h1>
+    <div class="badge">16+ • полная база • ситуации • инструкции</div>
+    <div class="warning">
+        ⚡ Вся информация основана на Конституции РФ, УК РФ, КоАП РФ, ГК РФ, законах «О полиции» и «О частной охранной деятельности». Материалы носят образовательный характер. В случае реальных конфликтов рекомендуем обращаться к профессиональным юристам.
     </div>
 
-    <!-- Важное предупреждение -->
-    <div class="disclaimer">
-        ⚡ Данный сайт создан в образовательных и информационных целях на основе действующего законодательства РФ.  
-        Материалы не являются официальной правовой консультацией. Для точных разъяснений обращайтесь к квалифицированным юристам или государственным органам.  
-        Все ссылки ведут на официальные источники (открываются в новых вкладках).
-    </div>
-
-    <!-- БАЗА ЗНАНИЙ: КОДЕКСЫ И СТАТЬИ -->
-    <div class="section">
-        <h2>📚 БАЗА ЗНАНИЙ</h2>
-        <div class="cards">
-            <div class="card">
-                <h3>Конституция РФ</h3>
-                <ul>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_28399/1ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 22 — свобода и неприкосновенность</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_28399/2ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 23 — частная жизнь</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_28399/3ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 29 — информация и свобода слова</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_28399/4ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 45 — защита прав</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_28399/5ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 51 — право молчать</a></li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>Уголовный кодекс (УК РФ)</h3>
-                <ul>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_10699/8ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 158 — кража</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_10699/9ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 161 — грабёж</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_10699/10ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 203 — превышение полномочий охраной</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_10699/11ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 127 — незаконное лишение свободы</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_10699/12ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 306 — ложный донос</a></li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>КоАП РФ</h3>
-                <ul>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_34661/13ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 5.61 — оскорбление</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_34661/14ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 7.27 — мелкое хищение</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_34661/15ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 20.1 — мелкое хулиганство (мат)</a></li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>ГК РФ / спецзаконы</h3>
-                <ul>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_9027/16ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Ст. 151 ГК РФ — моральный вред</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_8287/17ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Закон об охране (ст. 12, 12.1)</a></li>
-                    <li><a href="http://www.consultant.ru/document/cons_doc_LAW_6020/18ad0c4d4b2b9a8a5e5f6a8b6c7d8e9f0/" target="_blank">Закон о полиции (ст. 5, 13)</a></li>
-                </ul>
+    <div class="grid">
+        
+        <!-- 1. КОНСТИТУЦИЯ РФ (ГЛАВНОЕ) -->
+        <div class="block">
+            <h2><span>📜 1</span> КОНСТИТУЦИЯ РФ (ключевые статьи)</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>Статья 22</h3>
+                    <p>Каждый имеет право на свободу и личную неприкосновенность. Арест, заключение под стражу допускаются только по судебному решению.</p>
+                </div>
+                <div class="card">
+                    <h3>Статья 23</h3>
+                    <p>Право на неприкосновенность частной жизни, личную и семейную тайну, защиту своей чести и доброго имени.</p>
+                </div>
+                <div class="card">
+                    <h3>Статья 29</h3>
+                    <p>Каждый имеет право свободно искать, получать, передавать, производить и распространять информацию любым законным способом. (Основа для съёмки в общественных местах).</p>
+                </div>
+                <div class="card">
+                    <h3>Статья 45</h3>
+                    <p>Каждый вправе защищать свои права и свободы всеми способами, не запрещёнными законом.</p>
+                </div>
+ <div class="card">
+                    <h3>Статья 51</h3>
+                    <p>Никто не обязан свидетельствовать против себя самого, своего супруга и близких родственников. (Право молчать).</p>
+                </div>
             </div>
         </div>
-    </div>
 
-    <!-- КТО ЕСТЬ КТО: полномочия -->
-    <div class="section">
-        <h2>🛡️ КТО ЕСТЬ КТО</h2>
-        <div class="cards">
-            <div class="card">
-                <h3>👮 Охранник (ЧОП)</h3>
-                <ul>
-                    <li>✔️ Может наблюдать, попросить показать сумку</li>
-                    <li>❌ НЕ может обыскивать, лезть в карманы</li>
-                    <li>❌ НЕ может задерживать без явной кражи</li>
-                    <li>🔹 Обязан предъявить удостоверение</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>👮‍♀️ Полицейский</h3>
-                <ul>
-                    <li>✔️ Проверить документы, задержать до 48ч</li>
-                    <li>✔️ Досмотр только с понятыми, одного пола</li>
-                    <li>✔️ Обязан представиться (звание, фамилия)</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>🩺 Скорая / Врач</h3>
-                <ul>
-                    <li>✔️ Фиксируют побои, выдают справку</li>
-                    <li>✔️ Могут госпитализировать</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>⚖️ Участковый</h3>
-                <ul>
-                    <li>✔️ Принимает заявления, проводит профилактику</li>
-                    <li>✔️ Может приехать по вызову</li>
-                </ul>
+        <!-- 2. УГОЛОВНЫЙ КОДЕКС (УК РФ) – основные статьи -->
+        <div class="block">
+            <h2><span>⚔️ 2</span> УГОЛОВНЫЙ КОДЕКС РФ</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>Ст. 158 (Кража)</h3>
+                    <p>Тайное хищение чужого имущества. До 2 лет лишения свободы (с отягчающими до 10).</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 161 (Грабеж)</h3>
+                    <p>Открытое хищение чужого имущества. До 4 лет (до 12 с отягчающими).</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 162 (Разбой)</h3>
+                    <p>Нападение с целью хищения, опасное для жизни или здоровья. До 8 лет (до 15 с отягчающими).</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 167 (Повреждение имущества)</h3>
+                    <p>Умышленное уничтожение или повреждение чужого имущества. Штраф до 40 тыс. либо до 2 лет.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 203 (Превышение полномочий частным охранником)</h3>
+                    <p>Совершение охранником действий, выходящих за пределы его полномочий. Штраф до 200 тыс. либо до 7 лет (если с насилием).</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 127 (Незаконное лишение свободы)</h3>
+                    <p>Незаконное лишение человека свободы, не связанное с похищением. До 2 лет.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 119 (Угроза убийством)</h3>
+                    <p>Угроза убийством или причинением тяжкого вреда здоровью. До 2 лет.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 306 (Ложный донос)</h3>
+                    <p>Заведомо ложное сообщение о совершении преступления. До 2 лет.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 128.1 (Клевета)</h3>
+                    <p>Распространение заведомо ложных сведений, порочащих честь и достоинство. Штраф до 500 тыс.</p>
+                </div>
             </div>
         </div>
-    </div>
 
-    <!-- 20+ СИТУАЦИЙ (разбор) -->
-    <div class="section">
-        <h2>🔥 20+ РАЗБОРОВ СИТУАЦИЙ</h2>
-        <div class="situation-grid">
-            <div class="situation-item"><strong>1. Товар в кармане (не оплачен)</strong> — законно. Если спросят: «Я выбираю, потом оплачу».</div>
-            <div class="situation-item"><strong>2. Обвиняют в краже (ты не крал)</strong> — включи камеру: «Повторите обвинение. Ложный донос — ст. 306 УК».</div>
-            <div class="situation-item"><strong>3. Требуют открыть сумку</strong> — «Я не обязан. Вызывайте полицию».</div>
-            <div class="situation-item"><strong>4. Охранник лезет в карманы</strong> — «Руки убрал! Это ст. 203 УК (превышение)».</div>
-            <div class="situation-item"><strong>5. Преградили путь, не пускают</strong> — камера: «Вы ограничиваете свободу, ст. 127 УК».</div>
-            <div class="situation-item"><strong>6. Схватили за руку</strong> — «Отпусти, мне 16! Это отягчающее».</div>
-            <div class="situation-item"><strong>7. Вызвали полицию (ты не виноват)</strong> — жди, снимай, предъяви чеки.</div>
-            <div class="situation-item"><strong>8. Полиция приехала, обвиняют</strong> — спокойно объясни, покажи видео.</div>
-            <div class="situation-item"><strong>9. Везут в отдел</strong> — требуй адвоката и родителей.</div>
-            <div class="situation-item"><strong>10. Охранник матерится</strong> — «Фиксирую оскорбление, ст. 5.61 КоАП».</div>
-            <div class="situation-item"><strong>11. Угрожает («завалю»)</strong> — «Это ст. 119 УК (угроза убийством)».</div>
-            <div class="situation-item"><strong>12. Публичное унижение</strong> — основание для компенсации морального вреда.</div>
-            <div class="situation-item"><strong>13. Требуют удалить видео</strong> — «Съёмка законна, ст. 29 Конституции».</div>
-            <div class="situation-item"><strong>14. Вырывают телефон</strong> — кричи «Грабёж! ст. 161 УК».</div>
-            <div class="situation-item"><strong>15. Друзья снимают, им угрожают</strong> — «Они операторы, не трогать».</div>
-            <div class="situation-item"><strong>16. Купил просрочку</strong> — иди к админу, требуй возврат.</div>
-            <div class="situation-item"><strong>17. Отказываются возвращать</strong> — Роспотребнадзор 8-800-555-49-43.</div>
-            <div class="situation-item"><strong>18. Комендантский час (16 лет, 22:30)</strong> — до 23:00 можно, после — объясни полиции.</div>
-            <div class="situation-item"><strong>19. Тетка пристаёт (покупатель)</strong> — игнор или камера.</div>
-            <div class="situation-item"><strong>20. Не предъявляют удостоверение</strong> — «Не общаюсь без подтверждения».</div>
-            <div class="situation-item"><strong>21. Хотят забрать телефон друга</strong> — «Это грабёж, все снимают».</div>
-            <div class="situation-item"><strong>22. В подсобку тащат</strong> — упирайся, кричи, звони 112.</div>
+        <!-- 3. КОДЕКС ОБ АДМИНИСТРАТИВНЫХ ПРАВОНАРУШЕНИЯХ (КоАП РФ) -->
+        <div class="block">
+            <h2><span>🚨 3</span> КоАП РФ</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>Ст. 5.61 (Оскорбление)</h3>
+                    <p>Унижение чести и достоинства в неприличной форме. Штраф: на граждан 3-5 тыс., на должностных лиц 30-50 тыс., на юрлиц 100-200 тыс.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 7.27 (Мелкое хищение)</h3>
+                    <p>Хищение чужого имущества стоимостью до 2 500 руб. Штраф до 5-кратной стоимости похищенного, но не менее 1 000 руб., либо арест до 15 суток.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 20.1 (Мелкое хулиганство)</h3>
+                    <p>Нецензурная брань в общественных местах, оскорбительное приставание. Штраф 500-1 500 руб. или арест до 15 суток.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 14.4 (Продажа просрочки)</h3>
+                    <p>Продажа товаров ненадлежащего качества (с истекшим сроком годности). На юрлиц штраф 20-30 тыс., на должностных 3-10 тыс.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 19.3 (Неповиновение полиции)</h3>
+                    <p>Неповиновение законному распоряжению сотрудника полиции. Штраф 2-4 тыс., либо арест до 15 суток.</p>
+                </div>
+            </div>
         </div>
-    </div>
 
-    <!-- ЧТО ГОВОРИТЬ (универсальные фразы) -->
-    <div class="section">
-        <h2>🗣️ ЧТО ГОВОРИТЬ (КОПИЛКА ФРАЗ)</h2>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-            <span class="inline-code">«Я ничего не нарушаю»</span>
-            <span class="inline-code">«Вызывайте полицию, я подожду»</span>
-            <span class="inline-code">«Я снимаю на основании ст. 29 Конституции»</span>
-            <span class="inline-code">«Руки не трогать, мне 16 лет»</span>
-            <span class="inline-code">«Повторите обвинение на камеру»</span>
-            <span class="inline-code">«Это ст. 203 УК — превышение»</span>
-            <span class="inline-code">«Зато я вижу, какой вы культурный»</span>
-            <span class="inline-code">«Как круто вы выражаетесь! Повторите полиции?»</span>
-            <span class="inline-code">«Я отказываюсь от показаний (ст. 51 Конституции)»</span>
-            <span class="inline-code">«Прочитайте протокол вслух, я не разбираю почерк»</span>
+        <!-- 4. ГРАЖДАНСКИЙ КОДЕКС (ГК РФ) И ДРУГИЕ ЗАКОНЫ -->
+        <div class="block">
+            <h2><span>💰 4</span> ГК РФ И СПЕЦИАЛЬНЫЕ ЗАКОНЫ</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>Ст. 151 ГК РФ (Моральный вред)</h3>
+                    <p>Если гражданину причинены физические или нравственные страдания, суд может возложить на нарушителя обязанность денежной компенсации.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 1064 ГК РФ (Возмещение вреда)</h3>
+                    <p>Вред, причинённый личности или имуществу, подлежит возмещению в полном объёме лицом, причинившим вред.</p>
+                </div>
+                <div class="card">
+                    <h3>Ст. 1099-1101 ГК РФ</h3>
+                    <p>Основания и способы компенсации морального вреда.</p>
+                </div>
+                <div class="card">
+                    <h3>Закон об охране (№ 2487-1)</h3>
+                    <p><b>Ст. 12:</b> Права охранника: требовать соблюдения пропускного режима, задерживать лиц, совершивших противоправные действия. <br>
+                    <b>Ст. 12.1:</b> Охранник обязан предъявить удостоверение по требованию граждан. <br>
+                    <b>Ст. 16:</b> Применение физической силы допускается только для защиты или при сопротивлении. <br>
+                    <b>Ст. 17:</b> К несовершеннолетним спецсредства применять запрещено (если возраст очевиден).</p>
+                </div>
+                <div class="card">
+                    <h3>Закон о полиции (№ 3-ФЗ)</h3>
+                    <p><b>Ст. 5:</b> Полиция обязана соблюдать права и свободы граждан. <br>
+                    <b>Ст. 12:</b> Обязанность принимать заявления, пресекать правонарушения. <br>
+                    <b>Ст. 13:</b> Право проверять документы, задерживать на срок до 48 часов, проводить досмотр с понятыми.</p>
+                </div>
+            </div>
         </div>
-    </div>
 
-    <!-- ССЫЛКИ НА ОФИЦИАЛЬНЫЕ РЕСУРСЫ (открываются в новой вкладке) -->
-    <hr>
-    <div class="footer-links">
-        <a href="http://pravo.gov.ru" target="_blank">📄 Официальный портал правовой информации</a>
-        <a href="http://www.consultant.ru" target="_blank">⚖️ Консультант Плюс</a>
-        <a href="http://мвд.рф" target="_blank">🚔 МВД РФ</a>
-        <a href="http://rospotrebnadzor.ru" target="_blank">🛒 Роспотребнадзор</a>
-        <a href="http://вправе.рф" target="_blank">📘 Портал бесплатной юрпомощи</a>
-    </div>
-    <div class="small-note">
-        Все ссылки ведут на официальные ресурсы. Вся информация носит ознакомительный характер.<br>
-        © 2025 • Проект для повышения правовой грамотности
+        <!-- 5. ОХРАННИК: ПОДРОБНЕЙШИЙ РАЗБОР -->
+        <div class="block">
+            <h2><span>🛡️ 5</span> ОХРАННИК (ЧОП): ПРАВА И ЗАПРЕТЫ</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>✅ ИМЕЕТ ПРАВО</h3>
+                    <ul style="margin-left:20px;">
+                        <li>Наблюдать, следить визуально.</li>
+                        <li>Попросить показать сумку (но не требовать).</li>
+                        <li>Вызвать полицию.</li>
+                        <li>Задержать, если своими глазами видел кражу (до приезда полиции).</li>
+                        <li>Применить силу при сопротивлении или нападении.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>❌ НЕ ИМЕЕТ ПРАВА</h3>
+                    <ul style="margin-left:20px;">
+                        <li>Обыскивать, лезть в карманы (только полиция).</li>
+                        <li>Требовать документы (паспорт).</li>
+                        <li>Задерживать без виде́ния кражи.</li>
+                        <li>Применять спецсредства к несовершеннолетним.</li>
+                        <li>Вырывать телефон, угрожать.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>📛 ЕСЛИ НАРУШАЕТ — ЕМУ ГРОЗИТ</h3>
+                    <ul style="margin-left:20px;">
+                        <li>Ст. 203 УК (превышение) — до 7 лет.</li>
+                        <li>Ст. 127 УК (незаконное лишение свободы) — до 2 лет.</li>
+                        <li>Ст. 161 УК (грабёж за телефон) — до 4 лет.</li>
+                        <li>Ст. 5.61 КоАП (оскорбление) — штраф до 5 тыс.</li>
+                        <li>Увольнение, лишение лицензии.</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <h3 style="margin-top:15px;">📌 ОБЯЗАННОСТИ ОХРАННИКА</h3>
+            <p>По требованию гражданина охранник обязан предъявить удостоверение (ст. 12.1 Закона об охране). Иметь бейдж с ФИО и названием ЧОПа.</p>
+            <p>Если охранник отказывается предъявить удостоверение — ты вправе не общаться с ним и не реагировать.</p>
+        </div>
+
+        <!-- 6. ПОЛИЦЕЙСКИЙ И УЧАСТКОВЫЙ -->
+        <div class="block">
+            <h2><span>👮 6</span> ПОЛИЦЕЙСКИЙ / УЧАСТКОВЫЙ</h2>
+            <div class="cols">
+                <div class="card">
+                    <h3>✅ МОЖЕТ</h3>
+                    <ul>
+                        <li>Проверить документы (паспорт).</li>
+                        <li>Задержать на 48 часов при подозрении в преступлении.</li>
+                        <li>Досмотреть вещи с понятыми одного пола и протоколом.</li>
+                        <li>Вызвать в отдел, доставить.</li>
+                        <li>Составить протокол об административном правонарушении.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>❌ НЕ МОЖЕТ</h3>
+                    <ul>
+                        <li>Обыскивать без понятых.</li>
+                        <li>Применять силу без основания.</li>
+                        <li>Не представляться (обязан назвать должность, звание, фамилию).</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>📋 УЧАСТКОВЫЙ</h3>
+                    <p>Закреплён за территорией. Проводит приём граждан, рассматривает заявления, проводит профилактику. Тоже обязан представиться.</p>
+                </div>
+            </div>
+            <p style="margin-top:20px;"><b>Фраза для полицейского:</b> «Представьтесь, пожалуйста, назовите должность, звание и фамилию. На каком основании вы ко мне обращаетесь?»</p>
+        </div>
+
+        <!-- 7. РОСГВАРДИЯ И ДРУГИЕ -->
+        <div class="block">
+            <h2><span>🚓 7</span> РОСГВАРДИЯ, СКОРАЯ, ПРОКУРАТУРА</h2>
+            <div class="cols">
+                <div class="card"><h3>🔫 Росгвардия</h3> Приезжает по тревожной кнопке. Может задерживать, применять оружие. Относится к правоохранительным органам.</div>
+                <div class="card"><h3>🩺 Скорая помощь</h3> Фиксирует побои, выдаёт справки, госпитализирует. Справка — доказательство для суда.</div>
+                <div class="card"><h3>⚖️ Прокуратура/СК</h3> Расследуют тяжкие преступления (избиение, угрозы, превышение). Можно подавать жалобу.</div>
+            </div>
+        </div>
+
+        <!-- 8. СИТУАЦИИ (20+) -->
+        <div class="block">
+            <h2><span>🔥 8</span> РАЗБОР СИТУАЦИЙ (что делать)</h2>
+            <div class="situation-item"><strong>1. Ты положил товар в карман (не оплатил)</strong> — законно. Это выбор товара. Если спросят: «Я выбираю, потом оплачу».</div>
+            <div class="situation-item"><strong>2. Охранник обвиняет в краже (ты не крал)</strong> — включи камеру: «Повторите обвинение на видео. Ложный донос — ст. 306 УК РФ».</div>
+            <div class="situation-item"><strong>3. Требуют открыть сумку / рюкзак</strong> — «Я не обязан. Вызывайте полицию, если подозреваете».</div>
+            <div class="situation-item"><strong>4. Охранник лезет в карманы</strong> — «Руки убрал! Это ст. 203 УК РФ (превышение полномочий). Мне 16 лет».</div>
+            <div class="situation-item"><strong>5. Преградил путь, не даёт пройти</strong> — включи камеру: «Вы ограничиваете мою свободу. Это ст. 127 УК РФ (незаконное лишение свободы)».</div>
+            <div class="situation-item"><strong>6. Схватили за руку / за одежду</strong> — громко: «Отпустите! Мне 16 лет, это отягчающее обстоятельство. Применяете силу без оснований».</div>
+            <div class="situation-item"><strong>7. Вызвали полицию (ты не виноват)</strong> — жди спокойно. При полиции покажи видео и чеки.</div>
+            <div class="situation-item"><strong>8. Полиция приехала, тебя обвиняют</strong> — спокойно объясни, предъяви доказательства, ссылайся на ст. 51 (право молчать) если нужно.</div>
+            <div class="situation-item"><strong>9. Тебя везут в отдел</strong> — требуй адвоката и родителей. Не подписывай ничего без них.</div>
+            <div class="situation-item"><strong>10. Охранник матерится (оскорбляет)</strong> — «Фиксирую оскорбление. Это ст. 5.61 КоАП РФ».</div>
+            <div class="situation-item"><strong>11. Угрожает («я тебя завалю»)</strong> — «Это ст. 119 УК РФ (угроза убийством). Вызываю полицию».</div>
+            <div class="situation-item"><strong>12. Публичное унижение, обзывательства</strong> — основание для компенсации морального вреда (ст. 151 ГК). Снимай всё.</div>
+            <div class="situation-item"><strong>13. Требуют удалить видео</strong> — «Съёмка в общественном месте разрешена законом (ст. 29 Конституции). Я не обязан удалять».</div>
+            <div class="situation-item"><strong>14. Вырывают телефон / пытаются отобрать</strong> — кричи: «Грабёж! ст. 161 УК РФ! Свидетели, запомните его!».</div>
+            <div class="situation-item"><strong>15. Друзья снимают, им угрожают</strong> — «Они операторы, их съёмка законна. Не трогайте их».</div>
+            <div class="situation-item"><strong>16. Купил просроченный товар</strong> — иди к администратору, требуй возврат денег или замену.</div>
+            <div class="situation-item"><strong>17. Отказываются возвращать за просрочку</strong> — жалоба в Роспотребнадзор (8-800-555-49-43).</div>
+            <div class="situation-item"><strong>18. Комендантский час (16 лет, 22:30)</strong> — до 23:00 можно. Если затянулось до 23:00 из-за вызова полиции — ты не нарушаешь.</div>
+            <div class="situation-item"><strong>19. Другая покупательница (тетка) пристаёт</strong> — игнорируй или включи камеру. Не вступай в перепалку.</div>
+            <div class="situation-item"><strong>20. Охранник не предъявляет удостоверение</strong> — «Я не обязан общаться с человеком, который не подтвердил свои полномочия».</div>
+            <div class="situation-item"><strong>21. Хотят забрать телефон друга</strong> — «Это грабёж, все снимают, вызываем полицию».</div>
+            <div class="situation-item"><strong>22. Тащат в подсобку</strong> — упирайся, кричи, звони 112. Ни в коем случае не заходи.</div>
+        </div>
+
+        <!-- 9. ФРАЗЫ ДЛЯ ЛЮБОЙ СИТУАЦИИ -->
+        <div class="block">
+            <h2><span>🗣️ 9</span> ЧТО ГОВОРИТЬ (КОПИЛКА ФРАЗ)</h2>
+            <div class="phrase">«Я ничего не нарушаю. Вызывайте полицию, я подожду».</div>
+            <div class="phrase">«Я снимаю на основании ст. 29 Конституции РФ (право на информацию)».</div>
+            <div class="phrase">«Руки не трогать! Мне 16 лет, это отягчающее обстоятельство».</div>
+            <div class="phrase">«Повторите ваши слова на камеру. Я фиксирую возможное правонарушение».</div>
+            <div class="phrase">«Вы меня обвиняете в краже? Это клевета (ст. 128.1 УК)».</div>
+            <div class="phrase">«Вы превышаете полномочия (ст. 203 УК РФ)».</div>
+            <div class="phrase">«Я отказываюсь от дачи показаний на основании ст. 51 Конституции».</div>
+            <div class="phrase">«Не подходите ближе, это моё личное пространство».</div>
+            <div class="phrase">«Если у вас ко мне вопросы — вызывайте полицию. Я не буду с вами разговаривать без законных оснований».</div>
+            <div class="phrase">«Зато я вижу, какой вы культурный!»</div>
+            <div class="phrase">«Как круто вы выражаетесь! Повторите это при полиции?»</div>
+            <div class="phrase">«Вы сегодня в ударе» (сарказм, безопасно).</div>
+        </div>
+
+        <!-- 10. КАК ПОДАТЬ ЖАЛОБУ / КОМПЕНСАЦИЯ -->
+        <div class="block">
+            <h2><span>💰 10</span> КАК ПОЛУЧИТЬ КОМПЕНСАЦИЮ</h2>
+            <p><b>1. Собери доказательства:</b> видео, чеки, справки от врача, контакты свидетелей.<br>
+            <b>2. Подай заявление в полицию</b> — зарегистрируй, получи талон-уведомление.<br>
+            <b>3. Дождись проверки</b> (10-30 дней).<br>
+            <b>4. Подай гражданский иск</b> в суд о компенсации морального вреда (ст. 151, 1099-1101 ГК РФ).<br>
+            <b>Суммы:</b> за незаконное задержание 50-150 тыс., за оскорбление + угрозы до 300 тыс.</p>
+        </div>
+
+        <!-- ДИСКЛЕЙМЕР -->
+        <hr>
+        <div class="footer-note">
+            Все материалы основаны на официальных текстах законов РФ. Данный сайт — образовательный проект. В сложных ситуациях обращайтесь к квалифицированным юристам.<br>
+            © 2025 • ПРАВО В КАРМАНЕ
+        </div>
     </div>
 </div>
 </body>
